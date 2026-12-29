@@ -1,0 +1,377 @@
+{
+  "version": 1,
+  "source": "reference atlas 1344x756 (RGBA)",
+  "alpha": "straight (unpremultiplied); RGB bled into transparent pixels",
+  "atlas": {
+    "image": "blood_atlas.png",
+    "width": 1024,
+    "height": 1024
+  },
+  "animations": {
+    "slash": {
+      "frameCount": 6,
+      "frameWidth": 192,
+      "frameHeight": 124,
+      "pivot": {
+        "x": 22,
+        "y": 105
+      },
+      "order": [
+        "slash/frame_01.png",
+        "slash/frame_02.png",
+        "slash/frame_03.png",
+        "slash/frame_04.png",
+        "slash/frame_05.png",
+        "slash/frame_06.png"
+      ],
+      "fps": 24,
+      "duration": 0.25,
+      "holdSeconds": 0.04,
+      "fadeOutSeconds": 0.12,
+      "totalLifetime": 0.41,
+      "loop": false,
+      "sheet": {
+        "image": "sheets/slash_sheet.png",
+        "columns": 3,
+        "rows": 2
+      },
+      "atlasRects": [
+        [
+          170,
+          274,
+          192,
+          124
+        ],
+        [
+          366,
+          274,
+          192,
+          124
+        ],
+        [
+          562,
+          274,
+          192,
+          124
+        ],
+        [
+          758,
+          274,
+          192,
+          124
+        ],
+        [
+          2,
+          402,
+          192,
+          124
+        ],
+        [
+          198,
+          402,
+          192,
+          124
+        ]
+      ]
+    },
+    "impact": {
+      "frameCount": 6,
+      "frameWidth": 180,
+      "frameHeight": 132,
+      "pivot": {
+        "x": 92,
+        "y": 68
+      },
+      "order": [
+        "impact/frame_01.png",
+        "impact/frame_02.png",
+        "impact/frame_03.png",
+        "impact/frame_04.png",
+        "impact/frame_05.png",
+        "impact/frame_06.png"
+      ],
+      "fps": 24,
+      "duration": 0.25,
+      "holdSeconds": 0.06,
+      "fadeOutSeconds": 0.2,
+      "totalLifetime": 0.51,
+      "loop": false,
+      "sheet": {
+        "image": "sheets/impact_sheet.png",
+        "columns": 3,
+        "rows": 2
+      },
+      "atlasRects": [
+        [
+          2,
+          2,
+          180,
+          132
+        ],
+        [
+          186,
+          2,
+          180,
+          132
+        ],
+        [
+          370,
+          2,
+          180,
+          132
+        ],
+        [
+          554,
+          2,
+          180,
+          132
+        ],
+        [
+          738,
+          2,
+          180,
+          132
+        ],
+        [
+          2,
+          138,
+          180,
+          132
+        ]
+      ]
+    },
+    "directional_spray": {
+      "frameCount": 6,
+      "frameWidth": 208,
+      "frameHeight": 116,
+      "pivot": {
+        "x": 7,
+        "y": 56
+      },
+      "order": [
+        "directional_spray/frame_01.png",
+        "directional_spray/frame_02.png",
+        "directional_spray/frame_03.png",
+        "directional_spray/frame_04.png",
+        "directional_spray/frame_05.png",
+        "directional_spray/frame_06.png"
+      ],
+      "fps": 20,
+      "duration": 0.3,
+      "holdSeconds": 0.04,
+      "fadeOutSeconds": 0.16,
+      "totalLifetime": 0.5,
+      "loop": false,
+      "sheet": {
+        "image": "sheets/directional_spray_sheet.png",
+        "columns": 3,
+        "rows": 2
+      },
+      "atlasRects": [
+        [
+          394,
+          402,
+          208,
+          116
+        ],
+        [
+          606,
+          402,
+          208,
+          116
+        ],
+        [
+          2,
+          530,
+          208,
+          116
+        ],
+        [
+          214,
+          530,
+          208,
+          116
+        ],
+        [
+          426,
+          530,
+          208,
+          116
+        ],
+        [
+          638,
+          530,
+          208,
+          116
+        ]
+      ]
+    },
+    "dripping": {
+      "frameCount": 6,
+      "frameWidth": 160,
+      "frameHeight": 108,
+      "pivot": {
+        "x": 79,
+        "y": 89
+      },
+      "order": [
+        "dripping/frame_01.png",
+        "dripping/frame_02.png",
+        "dripping/frame_03.png",
+        "dripping/frame_04.png",
+        "dripping/frame_05.png",
+        "dripping/frame_06.png"
+      ],
+      "fps": 12,
+      "duration": 0.5,
+      "holdSeconds": 0.1,
+      "fadeOutSeconds": 0.45,
+      "totalLifetime": 1.05,
+      "loop": false,
+      "sheet": {
+        "image": "sheets/dripping_sheet.png",
+        "columns": 3,
+        "rows": 2
+      },
+      "atlasRects": [
+        [
+          850,
+          530,
+          160,
+          108
+        ],
+        [
+          2,
+          650,
+          160,
+          108
+        ],
+        [
+          166,
+          650,
+          160,
+          108
+        ],
+        [
+          330,
+          650,
+          160,
+          108
+        ],
+        [
+          494,
+          650,
+          160,
+          108
+        ],
+        [
+          658,
+          650,
+          160,
+          108
+        ]
+      ]
+    },
+    "mist": {
+      "frameCount": 6,
+      "frameWidth": 164,
+      "frameHeight": 124,
+      "pivot": {
+        "x": 84,
+        "y": 61
+      },
+      "order": [
+        "mist/frame_01.png",
+        "mist/frame_02.png",
+        "mist/frame_03.png",
+        "mist/frame_04.png",
+        "mist/frame_05.png",
+        "mist/frame_06.png"
+      ],
+      "fps": 12,
+      "duration": 0.5,
+      "holdSeconds": 0.0,
+      "fadeOutSeconds": 0.35,
+      "totalLifetime": 0.85,
+      "loop": false,
+      "sheet": {
+        "image": "sheets/mist_sheet.png",
+        "columns": 3,
+        "rows": 2
+      },
+      "atlasRects": [
+        [
+          186,
+          138,
+          164,
+          124
+        ],
+        [
+          354,
+          138,
+          164,
+          124
+        ],
+        [
+          522,
+          138,
+          164,
+          124
+        ],
+        [
+          690,
+          138,
+          164,
+          124
+        ],
+        [
+          858,
+          138,
+          164,
+          124
+        ],
+        [
+          2,
+          274,
+          164,
+          124
+        ]
+      ]
+    }
+  },
+  "particles": {
+    "drop_01": {
+      "image": "particles/drop_01.png",
+      "width": 15,
+      "height": 32,
+      "atlasRect": [
+        822,
+        650,
+        15,
+        32
+      ]
+    },
+    "drop_02": {
+      "image": "particles/drop_02.png",
+      "width": 12,
+      "height": 26,
+      "atlasRect": [
+        841,
+        650,
+        12,
+        26
+      ]
+    },
+    "drop_03": {
+      "image": "particles/drop_03.png",
+      "width": 13,
+      "height": 19,
+      "atlasRect": [
+        857,
+        650,
+        13,
+        19
+      ]
+    }
+  }
+}
