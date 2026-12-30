@@ -1,0 +1,787 @@
+{
+  "version": 1,
+  "sampleRate": 48000,
+  "format": "wav/pcm16",
+  "basePath": "assets/audio/",
+  "sounds": {
+    "swing_light": {
+      "files": [
+        "combat/swing_light_01.wav",
+        "combat/swing_light_02.wav",
+        "combat/swing_light_03.wav"
+      ],
+      "duration": 0.21,
+      "durations": [
+        0.17,
+        0.19,
+        0.21
+      ],
+      "category": "combat",
+      "gain": 0.55,
+      "loop": false,
+      "channels": 1
+    },
+    "swing_heavy": {
+      "files": [
+        "combat/swing_heavy_01.wav",
+        "combat/swing_heavy_02.wav"
+      ],
+      "duration": 0.36,
+      "durations": [
+        0.31,
+        0.36
+      ],
+      "category": "combat",
+      "gain": 0.65,
+      "loop": false,
+      "channels": 1
+    },
+    "swing_fire": {
+      "files": [
+        "combat/swing_fire.wav"
+      ],
+      "duration": 0.3,
+      "durations": [
+        0.3
+      ],
+      "category": "combat",
+      "gain": 0.65,
+      "loop": false,
+      "channels": 1
+    },
+    "swing_electric": {
+      "files": [
+        "combat/swing_electric.wav"
+      ],
+      "duration": 0.26,
+      "durations": [
+        0.26
+      ],
+      "category": "combat",
+      "gain": 0.6,
+      "loop": false,
+      "channels": 1
+    },
+    "swing_void": {
+      "files": [
+        "combat/swing_void.wav"
+      ],
+      "duration": 0.34,
+      "durations": [
+        0.34
+      ],
+      "category": "combat",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 1
+    },
+    "hit_flesh_light": {
+      "files": [
+        "combat/hit_flesh_light_01.wav",
+        "combat/hit_flesh_light_02.wav",
+        "combat/hit_flesh_light_03.wav"
+      ],
+      "duration": 0.19,
+      "durations": [
+        0.15,
+        0.17,
+        0.19
+      ],
+      "category": "combat",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 1
+    },
+    "hit_flesh_heavy": {
+      "files": [
+        "combat/hit_flesh_heavy_01.wav",
+        "combat/hit_flesh_heavy_02.wav"
+      ],
+      "duration": 0.25,
+      "durations": [
+        0.22,
+        0.25
+      ],
+      "category": "combat",
+      "gain": 0.8,
+      "loop": false,
+      "channels": 1
+    },
+    "hit_crit": {
+      "files": [
+        "combat/hit_crit_01.wav",
+        "combat/hit_crit_02.wav"
+      ],
+      "duration": 0.29,
+      "durations": [
+        0.26,
+        0.29
+      ],
+      "category": "combat",
+      "gain": 0.85,
+      "loop": false,
+      "channels": 1
+    },
+    "hit_fire": {
+      "files": [
+        "combat/hit_fire.wav"
+      ],
+      "duration": 0.24,
+      "durations": [
+        0.24
+      ],
+      "category": "combat",
+      "gain": 0.75,
+      "loop": false,
+      "channels": 1
+    },
+    "hit_lightning": {
+      "files": [
+        "combat/hit_lightning.wav"
+      ],
+      "duration": 0.22,
+      "durations": [
+        0.22
+      ],
+      "category": "combat",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 1
+    },
+    "hit_void": {
+      "files": [
+        "combat/hit_void.wav"
+      ],
+      "duration": 0.28,
+      "durations": [
+        0.28
+      ],
+      "category": "combat",
+      "gain": 0.75,
+      "loop": false,
+      "channels": 1
+    },
+    "parry_normal": {
+      "files": [
+        "combat/parry_normal_01.wav",
+        "combat/parry_normal_02.wav"
+      ],
+      "duration": 0.4,
+      "durations": [
+        0.34,
+        0.4
+      ],
+      "category": "combat",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 1
+    },
+    "parry_perfect": {
+      "files": [
+        "combat/parry_perfect_01.wav",
+        "combat/parry_perfect_02.wav"
+      ],
+      "duration": 0.8,
+      "durations": [
+        0.68,
+        0.8
+      ],
+      "category": "combat",
+      "gain": 0.9,
+      "loop": false,
+      "channels": 1
+    },
+    "blade_draw": {
+      "files": [
+        "combat/blade_draw.wav"
+      ],
+      "duration": 0.32,
+      "durations": [
+        0.32
+      ],
+      "category": "combat",
+      "gain": 0.6,
+      "loop": false,
+      "channels": 1
+    },
+    "blade_sheath_click": {
+      "files": [
+        "combat/blade_sheath_click.wav"
+      ],
+      "duration": 0.2,
+      "durations": [
+        0.2
+      ],
+      "category": "combat",
+      "gain": 0.55,
+      "loop": false,
+      "channels": 1
+    },
+    "enemy_telegraph": {
+      "files": [
+        "combat/enemy_telegraph.wav"
+      ],
+      "duration": 0.3,
+      "durations": [
+        0.3
+      ],
+      "category": "combat",
+      "gain": 0.65,
+      "loop": false,
+      "channels": 1
+    },
+    "sever_limb": {
+      "files": [
+        "gore/sever_limb_01.wav",
+        "gore/sever_limb_02.wav"
+      ],
+      "duration": 0.38,
+      "durations": [
+        0.33,
+        0.38
+      ],
+      "category": "gore",
+      "gain": 0.8,
+      "loop": false,
+      "channels": 1
+    },
+    "sever_decap": {
+      "files": [
+        "gore/sever_decap_01.wav",
+        "gore/sever_decap_02.wav"
+      ],
+      "duration": 0.43,
+      "durations": [
+        0.38,
+        0.43
+      ],
+      "category": "gore",
+      "gain": 0.85,
+      "loop": false,
+      "channels": 1
+    },
+    "blood_spray": {
+      "files": [
+        "gore/blood_spray_01.wav",
+        "gore/blood_spray_02.wav"
+      ],
+      "duration": 0.52,
+      "durations": [
+        0.42,
+        0.52
+      ],
+      "category": "gore",
+      "gain": 0.55,
+      "loop": false,
+      "channels": 1
+    },
+    "blood_drip": {
+      "files": [
+        "gore/blood_drip_01.wav",
+        "gore/blood_drip_02.wav",
+        "gore/blood_drip_03.wav"
+      ],
+      "duration": 0.15,
+      "durations": [
+        0.11,
+        0.13,
+        0.15
+      ],
+      "category": "gore",
+      "gain": 0.25,
+      "loop": false,
+      "channels": 1
+    },
+    "bone_crack": {
+      "files": [
+        "gore/bone_crack_01.wav",
+        "gore/bone_crack_02.wav",
+        "gore/bone_crack_03.wav"
+      ],
+      "duration": 0.27,
+      "durations": [
+        0.19,
+        0.23,
+        0.27
+      ],
+      "category": "gore",
+      "gain": 0.65,
+      "loop": false,
+      "channels": 1
+    },
+    "bone_shatter_xray": {
+      "files": [
+        "gore/bone_shatter_xray.wav"
+      ],
+      "duration": 0.72,
+      "durations": [
+        0.72
+      ],
+      "category": "gore",
+      "gain": 0.95,
+      "loop": false,
+      "channels": 1
+    },
+    "impale_pierce": {
+      "files": [
+        "gore/impale_pierce.wav"
+      ],
+      "duration": 0.38,
+      "durations": [
+        0.38
+      ],
+      "category": "gore",
+      "gain": 0.8,
+      "loop": false,
+      "channels": 1
+    },
+    "impale_rip_out": {
+      "files": [
+        "gore/impale_rip_out.wav"
+      ],
+      "duration": 0.34,
+      "durations": [
+        0.34
+      ],
+      "category": "gore",
+      "gain": 0.75,
+      "loop": false,
+      "channels": 1
+    },
+    "kick_heavy": {
+      "files": [
+        "gore/kick_heavy.wav"
+      ],
+      "duration": 0.3,
+      "durations": [
+        0.3
+      ],
+      "category": "gore",
+      "gain": 0.85,
+      "loop": false,
+      "channels": 1
+    },
+    "body_slam_stone": {
+      "files": [
+        "gore/body_slam_stone.wav"
+      ],
+      "duration": 0.7,
+      "durations": [
+        0.7
+      ],
+      "category": "gore",
+      "gain": 0.85,
+      "loop": false,
+      "channels": 1
+    },
+    "finisher_hit": {
+      "files": [
+        "gore/finisher_hit.wav"
+      ],
+      "duration": 0.65,
+      "durations": [
+        0.65
+      ],
+      "category": "gore",
+      "gain": 1.0,
+      "loop": false,
+      "channels": 1
+    },
+    "enemy_kill": {
+      "files": [
+        "gore/enemy_kill_01.wav",
+        "gore/enemy_kill_02.wav"
+      ],
+      "duration": 0.31,
+      "durations": [
+        0.26,
+        0.31
+      ],
+      "category": "gore",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 1
+    },
+    "player_hurt": {
+      "files": [
+        "gore/player_hurt_01.wav",
+        "gore/player_hurt_02.wav"
+      ],
+      "duration": 0.33,
+      "durations": [
+        0.28,
+        0.33
+      ],
+      "category": "gore",
+      "gain": 0.8,
+      "loop": false,
+      "channels": 1
+    },
+    "footstep_stone": {
+      "files": [
+        "movement/footstep_stone_01.wav",
+        "movement/footstep_stone_02.wav",
+        "movement/footstep_stone_03.wav",
+        "movement/footstep_stone_04.wav"
+      ],
+      "duration": 0.115,
+      "durations": [
+        0.085,
+        0.095,
+        0.105,
+        0.115
+      ],
+      "category": "movement",
+      "gain": 0.3,
+      "loop": false,
+      "channels": 1
+    },
+    "footstep_wood": {
+      "files": [
+        "movement/footstep_wood_01.wav",
+        "movement/footstep_wood_02.wav",
+        "movement/footstep_wood_03.wav"
+      ],
+      "duration": 0.125,
+      "durations": [
+        0.095,
+        0.11,
+        0.125
+      ],
+      "category": "movement",
+      "gain": 0.35,
+      "loop": false,
+      "channels": 1
+    },
+    "dash_whoosh": {
+      "files": [
+        "movement/dash_whoosh_01.wav",
+        "movement/dash_whoosh_02.wav"
+      ],
+      "duration": 0.29,
+      "durations": [
+        0.25,
+        0.29
+      ],
+      "category": "movement",
+      "gain": 0.55,
+      "loop": false,
+      "channels": 1
+    },
+    "jump_up": {
+      "files": [
+        "movement/jump_up.wav"
+      ],
+      "duration": 0.14,
+      "durations": [
+        0.14
+      ],
+      "category": "movement",
+      "gain": 0.3,
+      "loop": false,
+      "channels": 1
+    },
+    "prop_grab": {
+      "files": [
+        "movement/prop_grab.wav"
+      ],
+      "duration": 0.12,
+      "durations": [
+        0.12
+      ],
+      "category": "movement",
+      "gain": 0.4,
+      "loop": false,
+      "channels": 1
+    },
+    "prop_throw": {
+      "files": [
+        "movement/prop_throw.wav"
+      ],
+      "duration": 0.22,
+      "durations": [
+        0.22
+      ],
+      "category": "movement",
+      "gain": 0.5,
+      "loop": false,
+      "channels": 1
+    },
+    "bamboo_cut": {
+      "files": [
+        "environment/bamboo_cut_01.wav",
+        "environment/bamboo_cut_02.wav",
+        "environment/bamboo_cut_03.wav"
+      ],
+      "duration": 0.21,
+      "durations": [
+        0.16,
+        0.18,
+        0.21
+      ],
+      "category": "environment",
+      "gain": 0.75,
+      "loop": false,
+      "channels": 1
+    },
+    "ceramic_shatter": {
+      "files": [
+        "environment/ceramic_shatter_01.wav",
+        "environment/ceramic_shatter_02.wav"
+      ],
+      "duration": 0.62,
+      "durations": [
+        0.48,
+        0.62
+      ],
+      "category": "environment",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 1
+    },
+    "glass_shatter": {
+      "files": [
+        "environment/glass_shatter_01.wav",
+        "environment/glass_shatter_02.wav"
+      ],
+      "duration": 0.56,
+      "durations": [
+        0.42,
+        0.56
+      ],
+      "category": "environment",
+      "gain": 0.65,
+      "loop": false,
+      "channels": 1
+    },
+    "paper_rip": {
+      "files": [
+        "environment/paper_rip_01.wav",
+        "environment/paper_rip_02.wav"
+      ],
+      "duration": 0.3,
+      "durations": [
+        0.24,
+        0.3
+      ],
+      "category": "environment",
+      "gain": 0.55,
+      "loop": false,
+      "channels": 1
+    },
+    "prop_bump": {
+      "files": [
+        "environment/prop_bump_01.wav",
+        "environment/prop_bump_02.wav"
+      ],
+      "duration": 0.19,
+      "durations": [
+        0.15,
+        0.19
+      ],
+      "category": "environment",
+      "gain": 0.45,
+      "loop": false,
+      "channels": 1
+    },
+    "water_splash": {
+      "files": [
+        "environment/water_splash_01.wav",
+        "environment/water_splash_02.wav"
+      ],
+      "duration": 0.48,
+      "durations": [
+        0.38,
+        0.48
+      ],
+      "category": "environment",
+      "gain": 0.6,
+      "loop": false,
+      "channels": 1
+    },
+    "temple_bell": {
+      "files": [
+        "environment/temple_bell.wav"
+      ],
+      "duration": 3.8,
+      "durations": [
+        3.8
+      ],
+      "category": "environment",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 2
+    },
+    "ambience_bamboo_dojo": {
+      "files": [
+        "environment/ambience_bamboo_dojo.wav"
+      ],
+      "duration": 18.0,
+      "durations": [
+        18.0
+      ],
+      "category": "environment",
+      "gain": 0.2,
+      "loop": true,
+      "channels": 2
+    },
+    "slowmo_enter": {
+      "files": [
+        "cinematic/slowmo_enter.wav"
+      ],
+      "duration": 0.7,
+      "durations": [
+        0.7
+      ],
+      "category": "cinematic",
+      "gain": 0.8,
+      "loop": false,
+      "channels": 2
+    },
+    "slowmo_exit": {
+      "files": [
+        "cinematic/slowmo_exit.wav"
+      ],
+      "duration": 0.4,
+      "durations": [
+        0.4
+      ],
+      "category": "cinematic",
+      "gain": 0.75,
+      "loop": false,
+      "channels": 2
+    },
+    "ability_gravity": {
+      "files": [
+        "cinematic/ability_gravity.wav"
+      ],
+      "duration": 0.65,
+      "durations": [
+        0.65
+      ],
+      "category": "cinematic",
+      "gain": 0.8,
+      "loop": false,
+      "channels": 2
+    },
+    "ability_blade": {
+      "files": [
+        "cinematic/ability_blade.wav"
+      ],
+      "duration": 0.55,
+      "durations": [
+        0.55
+      ],
+      "category": "cinematic",
+      "gain": 0.7,
+      "loop": false,
+      "channels": 2
+    },
+    "ability_shockwave": {
+      "files": [
+        "cinematic/ability_shockwave.wav"
+      ],
+      "duration": 0.55,
+      "durations": [
+        0.55
+      ],
+      "category": "cinematic",
+      "gain": 0.85,
+      "loop": false,
+      "channels": 2
+    },
+    "ability_cast": {
+      "files": [
+        "cinematic/ability_cast.wav"
+      ],
+      "duration": 0.48,
+      "durations": [
+        0.48
+      ],
+      "category": "cinematic",
+      "gain": 0.65,
+      "loop": false,
+      "channels": 2
+    },
+    "boss_phase": {
+      "files": [
+        "cinematic/boss_phase.wav"
+      ],
+      "duration": 1.4,
+      "durations": [
+        1.4
+      ],
+      "category": "cinematic",
+      "gain": 0.85,
+      "loop": false,
+      "channels": 2
+    },
+    "taiko_drum": {
+      "files": [
+        "cinematic/taiko_drum_01.wav",
+        "cinematic/taiko_drum_02.wav"
+      ],
+      "duration": 1.8,
+      "durations": [
+        1.8,
+        1.8
+      ],
+      "category": "cinematic",
+      "gain": 0.8,
+      "loop": false,
+      "channels": 2
+    },
+    "victory_sting": {
+      "files": [
+        "cinematic/victory_sting.wav"
+      ],
+      "duration": 2.2,
+      "durations": [
+        2.2
+      ],
+      "category": "cinematic",
+      "gain": 0.75,
+      "loop": false,
+      "channels": 2
+    },
+    "ui_click": {
+      "files": [
+        "ui/ui_click.wav"
+      ],
+      "duration": 0.07,
+      "durations": [
+        0.07
+      ],
+      "category": "ui",
+      "gain": 0.4,
+      "loop": false,
+      "channels": 1
+    },
+    "ui_hover": {
+      "files": [
+        "ui/ui_hover.wav"
+      ],
+      "duration": 0.05,
+      "durations": [
+        0.05
+      ],
+      "category": "ui",
+      "gain": 0.18,
+      "loop": false,
+      "channels": 1
+    },
+    "ui_equip": {
+      "files": [
+        "ui/ui_equip.wav"
+      ],
+      "duration": 0.16,
+      "durations": [
+        0.16
+      ],
+      "category": "ui",
+      "gain": 0.45,
+      "loop": false,
+      "channels": 1
+    }
+  }
+}
